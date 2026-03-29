@@ -49,6 +49,8 @@ Create a `.env` file with your OpenRouter keys:
 ```env
 OPENROUTER_KEY=sk-or-v1-xxxx
 OPENROUTER_URL=https://openrouter.ai/api/v1
+
+## Add langsmith variables if you need complete tracing
 ```
 
 ### **3. Prepare Data & Run**
@@ -63,7 +65,7 @@ We are actively building the next evolution of the Agentic-CV-Expert:
 
 * **⚡ Automated Document Export:** Integration with `markdown-pdf` and `python-docx` to automatically convert the final Markdown output into polished, print-ready PDF and DOCX files.
 * **⚖️ The Final Validator:** A new "Super-Evaluator" node that performs a final, objective match-score analysis between the finished resume and the original JD to ensure 100% alignment before the user even opens the file.
-* **📈 Success Predictor:** Integration with historical hiring data to predict the "Call-back Probability" based on current market trends.
+* **📈 UI for improved User Experience:** UI built to make the process easier and improve the UX
 
 ---
 
@@ -102,7 +104,6 @@ The graph is structured into three distinct phases:
 * **Phase C: The Refinement Loop (Conditional)**
     * The `route_to_end` node evaluates the `recruiter_rating`, `senior_rating`, and `ceo_rating`. 
     * If any score is below the threshold (e.g., 85%), the graph routes back to the `edit_resume` node, creating a **Self-Correction Loop**.
-
 
 
 ### ### 4. Structured Output Enforcement

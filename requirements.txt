@@ -1,0 +1,19 @@
+# --- Core Agentic Framework ---
+langgraph>=0.0.10  # For multi-agent orchestration
+langchain-openai   # For OpenRouter/LLM integration
+pydantic>=2.0.0    # For structured data and state validation
+python-dotenv      # For managing .env variables
+
+# --- Visualization (Optional) ---
+# Required only if running agent.display_graph()
+grandalf           
+ipython            
+
+# --- Roadmap: Document Conversion ---
+# Required for upcoming PDF and DOCX export features
+python-docx        # For .docx generation
+md2pdf             # For converting Markdown to PDF
+# Alternatively: fpdf2 or reportlab
+
+# --- Utilities ---
+typing-extensions

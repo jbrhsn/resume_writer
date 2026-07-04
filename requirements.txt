@@ -1,19 +1,28 @@
 # --- Core Agentic Framework ---
+# Mirrors [project].dependencies in pyproject.toml. `pip install .` is equivalent.
 langgraph>=0.0.10  # For multi-agent orchestration
 langchain-openai   # For OpenRouter/LLM integration
 pydantic>=2.0.0    # For structured data and state validation
 python-dotenv      # For managing .env variables
+typing-extensions
 
-# --- Visualization (Optional) ---
-# Required only if running agent.display_graph()
-grandalf           
-ipython            
+# --- Optional: Graph visualization (extra "viz") ---
+# Required only for ResumeWriter.display_graph()
+grandalf
+ipython
 
-# --- Roadmap: Document Conversion ---
-# Required for upcoming PDF and DOCX export features
+# --- Optional: Web UI + multi-format export (extra "ui") ---
+# Required only to run `resume-writer-ui`.
+# Note: PDF export additionally needs the external `tectonic` TeX engine on
+# PATH (a system binary, NOT pip-installable). Without it, .md/.tex still work.
+fastapi
+uvicorn[standard]
+python-multipart
+
+# --- Optional: Document export, roadmap (extra "export") ---
+# Reserved for future DOCX/alt-PDF paths; not used by the main run.
 python-docx        # For .docx generation
 md2pdf             # For converting Markdown to PDF
-# Alternatively: fpdf2 or reportlab
 
-# --- Utilities ---
-typing-extensions
+# --- Optional: Development (extra "dev") ---
+pytest

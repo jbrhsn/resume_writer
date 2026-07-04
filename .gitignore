@@ -1,2 +1,21 @@
+# --- Local-only files (not committed) ---
 .env
-.venv
+.venv/
+AGENTS.md
+handoff.md
+development.md
+
+# --- Python build / cache artifacts ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# --- Editor / OS noise ---
+.DS_Store
+.idea/
+.vscode/
